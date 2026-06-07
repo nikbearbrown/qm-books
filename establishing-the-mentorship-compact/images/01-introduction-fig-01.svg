@@ -1,0 +1,122 @@
+<!--
+  Title: The Six-Module Lifecycle Map
+  Book: Establishing the Mentorship Compact
+  Chapter: 01-introduction
+  Figure: 01
+  Type: timeline / architecture map
+  Date: 2026-06-06
+  Source: pantry/01-introduction-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-01">
+  <title id="fig-title-01">The Six-Module Lifecycle Map</title>
+  <desc>A horizontal six-month internship timeline showing four sequential modules anchored to specific failure windows — Compact at Day 1–2, Scaffolding at Weeks 1–8, Identity at Months 2–4, and Exit at Months 5–6 — plus two cross-arc practice bands spanning the full timeline.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="01-introduction"
+      figure-number="01"
+      figure-title="The Six-Module Lifecycle Map"
+      figure-slug="01-introduction-fig-01"
+      figure-type="timeline"
+      priority="CRITICAL"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/01-introduction-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-01" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Figure title -->
+  <text x="350" y="30" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" font-weight="400" fill="#2a1a0e" text-anchor="middle">The Six-Module Lifecycle Map</text>
+
+  <!-- Subtitle -->
+  <text x="350" y="50" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Six-month internship timeline: four sequential modules, two cross-arc practices</text>
+
+  <!-- === TIMELINE AXIS === -->
+  <!-- Axis line -->
+  <line x1="60" y1="230" x2="640" y2="230" stroke="#2a1a0e" stroke-width="1.5"/>
+  <!-- Month ticks -->
+  <line x1="60"  y1="225" x2="60"  y2="235" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="157" y1="225" x2="157" y2="235" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="253" y1="225" x2="253" y2="235" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="350" y1="225" x2="350" y2="235" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="447" y1="225" x2="447" y2="235" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="543" y1="225" x2="543" y2="235" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="640" y1="225" x2="640" y2="235" stroke="#2a1a0e" stroke-width="1"/>
+
+  <!-- Month labels -->
+  <text x="60"  y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Start</text>
+  <text x="157" y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Mo 1</text>
+  <text x="253" y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Mo 2</text>
+  <text x="350" y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Mo 3</text>
+  <text x="447" y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Mo 4</text>
+  <text x="543" y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Mo 5</text>
+  <text x="640" y="249" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">Mo 6</text>
+
+  <!-- === MODULE BLOCKS (above axis) === -->
+
+  <!-- Module 1: Compact — Day 1–2 (narrow, at start) -->
+  <rect x="60" y="120" width="50" height="80" fill="#C8102E" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Connector from block to axis -->
+  <line x1="85" y1="200" x2="85" y2="230" stroke="#2a1a0e" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- Failure marker (downward wedge) -->
+  <polygon points="85,108 79,120 91,120" fill="#C8860E"/>
+  <!-- Label -->
+  <text x="85" y="143" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">Module 1</text>
+  <text x="85" y="157" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Compact</text>
+  <text x="85" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">Days 1–2</text>
+
+  <!-- Module 2: Scaffolding — Weeks 1–8 (spans ~months 0–2) -->
+  <rect x="118" y="120" width="155" height="80" fill="#787878" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <line x1="200" y1="200" x2="200" y2="230" stroke="#2a1a0e" stroke-width="1" stroke-dasharray="4 3"/>
+  <polygon points="200,108 194,120 206,120" fill="#C8860E"/>
+  <text x="200" y="143" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Module 2</text>
+  <text x="200" y="157" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Scaffolding</text>
+  <text x="200" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">Wks 1–8</text>
+
+  <!-- Module 3: Identity — Months 2–4 -->
+  <rect x="253" y="120" width="194" height="80" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <line x1="350" y1="200" x2="350" y2="230" stroke="#2a1a0e" stroke-width="1" stroke-dasharray="4 3"/>
+  <polygon points="350,108 344,120 356,120" fill="#C8860E"/>
+  <text x="350" y="143" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Module 3</text>
+  <text x="350" y="157" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Research Identity</text>
+  <text x="350" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Mo 2–4</text>
+
+  <!-- Module 4: Exit — Months 5–6 -->
+  <rect x="543" y="120" width="97" height="80" fill="#545454" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <line x1="591" y1="200" x2="591" y2="230" stroke="#2a1a0e" stroke-width="1" stroke-dasharray="4 3"/>
+  <polygon points="591,108 585,120 597,120" fill="#C8860E"/>
+  <text x="591" y="143" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Module 4</text>
+  <text x="591" y="157" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Exit</text>
+  <text x="591" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">Mo 5–6</text>
+
+  <!-- === CROSS-ARC BANDS (below axis) === -->
+
+  <!-- Band 1: Inclusion -->
+  <rect x="60" y="270" width="580" height="28" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="0.75" rx="0"/>
+  <text x="350" y="289" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Module 5 — Inclusion (cross-arc practice)</text>
+
+  <!-- Band 2: Independence -->
+  <rect x="60" y="308" width="580" height="28" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="0.75" rx="0"/>
+  <text x="350" y="327" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Module 6 — Independence (cross-arc practice)</text>
+
+  <!-- Legend for failure marker -->
+  <polygon points="370,365 364,376 376,376" fill="#C8860E"/>
+  <text x="382" y="375" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454">Failure window if module absent</text>
+  <text x="60" y="375" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454">Sequential modules</text>
+  <rect x="150" y="365" width="14" height="10" fill="#C8102E" stroke="none"/>
+  <rect x="168" y="365" width="14" height="10" fill="#787878" stroke="none"/>
+  <rect x="186" y="365" width="14" height="10" fill="#ADADAD" stroke="none"/>
+  <rect x="204" y="365" width="14" height="10" fill="#545454" stroke="none"/>
+
+  <!-- Caption -->
+  <text x="350" y="407" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Each module prevents a failure that occurs in a predictable window of the six-month internship.</text>
+</svg>

@@ -1,0 +1,122 @@
+<!--
+  Title: The Diagnosis Fork for Over-Asking
+  Book: Establishing the Mentorship Compact
+  Chapter: 07-fostering-independence
+  Figure: 02
+  Type: branching decision diagram
+  Date: 2026-06-06
+  Source: pantry/07-fostering-independence-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch07-02">
+  <title id="fig-title-ch07-02">The Diagnosis Fork for Over-Asking</title>
+  <desc>A three-branch fan decision diagram. Entry: repeated permission-asking observed. Diagnosis diamond fans to three cause nodes — confidence (able but doesn't trust herself), compact (authority never made explicit), and scaffolding (judgment never practiced) — each with a directionally distinct fix arrow: reflect back past decisions, fill in the explicit grant, or step back to Fading checkpoint structure.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="07-fostering-independence"
+      figure-number="02"
+      figure-title="The Diagnosis Fork for Over-Asking"
+      figure-slug="07-fostering-independence-fig-02"
+      figure-type="branching-decision"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/07-fostering-independence-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch07-02" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch07-02g" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The Diagnosis Fork for Over-Asking</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Three causes, three different fixes — applying the wrong fix is itself a named failure</text>
+
+  <!-- === Entry node: over-asking observed === -->
+  <rect x="228" y="60" width="244" height="52" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="350" y="80" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Repeated permission-asking</text>
+  <text x="350" y="94" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">observed in competent intern</text>
+  <text x="350" y="105" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(she can decide; she asks anyway)</text>
+
+  <!-- Arrow to diagnosis diamond -->
+  <line x1="350" y1="112" x2="350" y2="148" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-02)"/>
+
+  <!-- === Diagnosis diamond === -->
+  <polygon points="350,148 410,180 350,212 290,180" fill="#F5F5F5" stroke="#2a1a0e" stroke-width="1.5"/>
+  <text x="350" y="175" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Diagnose</text>
+  <text x="350" y="188" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">the cause</text>
+
+  <!-- === THREE BRANCHES === -->
+
+  <!-- Branch 1 (left): Confidence -->
+  <line x1="310" y1="196" x2="170" y2="248" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-02)"/>
+
+  <!-- Confidence cause node -->
+  <rect x="56" y="250" width="222" height="72" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="56" y="250" width="4" height="72" fill="#C8860E"/>
+  <!-- Capable hand with dashed self-loop glyph -->
+  <text x="76" y="292" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="20" fill="#C8860E">↺</text>
+  <text x="170" y="272" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Confidence cause</text>
+  <text x="170" y="287" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Can decide; doesn't</text>
+  <text x="170" y="300" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">trust herself</text>
+  <text x="170" y="313" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(ability ≠ self-trust)</text>
+
+  <!-- Fix arrow: reflect back past decisions (looping back up-left) -->
+  <path d="M 100 250 Q 60 210 130 200 Q 200 192 270 200" stroke="#787878" stroke-width="1.5" fill="none" stroke-dasharray="none" marker-end="url(#arrow-ch07-02g)"/>
+  <text x="110" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">Fix: reflect back</text>
+  <text x="110" y="232" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">past decisions</text>
+
+  <!-- Branch 2 (center): Compact -->
+  <line x1="350" y1="212" x2="350" y2="250" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-02)"/>
+
+  <!-- Compact cause node -->
+  <rect x="244" y="250" width="212" height="72" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="244" y="250" width="4" height="72" fill="#787878"/>
+  <!-- Empty authority-slot glyph (hollow rectangle) -->
+  <rect x="258" y="276" width="28" height="28" fill="none" stroke="#787878" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="350" y="272" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Compact cause</text>
+  <text x="350" y="287" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Authority was never</text>
+  <text x="350" y="300" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">made explicit</text>
+  <text x="350" y="313" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(gap in the Compact)</text>
+
+  <!-- Fix: explicit grant filling in the slot (arrow right into box) -->
+  <line x1="350" y1="322" x2="350" y2="350" stroke="#787878" stroke-width="1.5" marker-end="url(#arrow-ch07-02g)"/>
+  <rect x="278" y="351" width="144" height="28" fill="#F5F5F5" stroke="#787878" stroke-width="1.5" rx="0"/>
+  <text x="350" y="369" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Fix: explicit grant</text>
+
+  <!-- Branch 3 (right): Scaffolding -->
+  <line x1="392" y1="196" x2="532" y2="248" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-02)"/>
+
+  <!-- Scaffolding cause node -->
+  <rect x="422" y="250" width="222" height="72" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="422" y="250" width="4" height="72" fill="#C8102E"/>
+  <!-- Missing-rung ladder glyph -->
+  <line x1="440" y1="268" x2="440" y2="310" stroke="#C8102E" stroke-width="2"/>
+  <line x1="460" y1="268" x2="460" y2="310" stroke="#C8102E" stroke-width="2"/>
+  <!-- Rungs, with missing rung in middle -->
+  <line x1="440" y1="272" x2="460" y2="272" stroke="#C8102E" stroke-width="1.5"/>
+  <!-- Missing rung shown as dashed -->
+  <line x1="440" y1="286" x2="460" y2="286" stroke="#C8102E" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="440" y1="300" x2="460" y2="300" stroke="#C8102E" stroke-width="1.5"/>
+
+  <text x="545" y="272" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Scaffolding cause</text>
+  <text x="545" y="287" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Judgment was never</text>
+  <text x="545" y="300" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">practiced</text>
+  <text x="545" y="313" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(gap in Module 2)</text>
+
+  <!-- Fix: step back to Fading checkpoint -->
+  <path d="M 542 322 Q 542 360 430 370 Q 350 378 300 370" stroke="#787878" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch07-02g)"/>
+  <text x="490" y="355" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">Fix: step back to</text>
+  <text x="490" y="367" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">Fading structure</text>
+
+  <!-- Caption -->
+  <text x="350" y="400" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Each cause takes a different fix. Applying the wrong fix (granting autonomy to unpracticed judgment) is itself a named failure.</text>
+</svg>

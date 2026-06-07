@@ -1,0 +1,124 @@
+<!--
+  Title: Bottleneck, Cliff, Controlled Handoff
+  Book: Establishing the Mentorship Compact
+  Chapter: 07-fostering-independence
+  Figure: 03
+  Type: trajectory chart (quantitative)
+  Date: 2026-06-06
+  Source: pantry/07-fostering-independence-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch07-03">
+  <title id="fig-title-ch07-03">Bottleneck, Cliff, Controlled Handoff</title>
+  <desc>Three trajectory curves on shared axes showing intern decision-share over time. The bottleneck stays flat near zero across the full span. The cliff jumps to maximum mid-span then collapses. The controlled handoff rises in three gated steps to a high plateau, deliberately stopping below the dashed full-autonomy ceiling.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="07-fostering-independence"
+      figure-number="03"
+      figure-title="Bottleneck, Cliff, Controlled Handoff"
+      figure-slug="07-fostering-independence-fig-03"
+      figure-type="trajectory-chart"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/07-fostering-independence-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch07-03" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">Bottleneck, Cliff, Controlled Handoff</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Three trajectories of decision authority — only the third ends in working independence</text>
+
+  <!-- === CHART AREA === -->
+  <rect x="80" y="64" width="540" height="270" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="0.75" rx="0"/>
+
+  <!-- Y-axis -->
+  <line x1="80" y1="334" x2="80" y2="64" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-03)"/>
+  <!-- X-axis -->
+  <line x1="80" y1="334" x2="620" y2="334" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-03)"/>
+
+  <!-- Y-axis label -->
+  <text x="30" y="200" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle" transform="rotate(-90, 30, 200)">Intern decision-share</text>
+  <!-- Y-axis ticks -->
+  <line x1="75" y1="334" x2="85" y2="334" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="68" y="338" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="10" fill="#545454" text-anchor="end">0</text>
+  <line x1="75" y1="199" x2="85" y2="199" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="68" y="203" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="10" fill="#545454" text-anchor="end">50%</text>
+  <line x1="75" y1="118" x2="85" y2="118" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="68" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="10" fill="#545454" text-anchor="end">80%</text>
+
+  <!-- X-axis: final months -->
+  <text x="350" y="356" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="10" fill="#545454" text-anchor="middle">final months of internship →</text>
+  <!-- X ticks -->
+  <line x1="170" y1="334" x2="170" y2="339" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="350" y1="334" x2="350" y2="339" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="530" y1="334" x2="530" y2="339" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="170" y="352" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="9" fill="#545454" text-anchor="middle">Mo 4</text>
+  <text x="350" y="352" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="9" fill="#545454" text-anchor="middle">Mo 5</text>
+  <text x="530" y="352" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="9" fill="#545454" text-anchor="middle">Mo 6</text>
+
+  <!-- Gridlines -->
+  <line x1="80" y1="199" x2="620" y2="199" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+  <line x1="80" y1="118" x2="620" y2="118" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+  <line x1="170" y1="64" x2="170" y2="334" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+  <line x1="350" y1="64" x2="350" y2="334" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+  <line x1="530" y1="64" x2="530" y2="334" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- === DASHED CEILING: full autonomy not the target === -->
+  <line x1="90" y1="84" x2="610" y2="84" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="618" y="88" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">full</text>
+  <text x="618" y="99" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">auto.</text>
+  <text x="350" y="78" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#ADADAD" text-anchor="middle">— ceiling not targeted —</text>
+
+  <!-- === CURVE 1: Bottleneck (flat near zero) === -->
+  <!-- Red — authority never transfers -->
+  <line x1="100" y1="320" x2="600" y2="320" stroke="#C8102E" stroke-width="2"/>
+  <!-- End label -->
+  <text x="608" y="324" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E">bottleneck</text>
+
+  <!-- === CURVE 2: Cliff (flat → jump → collapse) === -->
+  <!-- Use ochre/gold approximation via secondary gray since we only have one red -->
+  <!-- Actually: use #ADADAD for cliff per palette rules — secondary neutral -->
+  <polyline points="100,308 330,308 330,94 370,94 370,300 600,300" stroke="#ADADAD" stroke-width="2" fill="none"/>
+  <text x="608" y="300" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#ADADAD">cliff</text>
+  <!-- Sawtooth collapse indicator -->
+  <polyline points="370,94 380,155 385,120 390,180 395,150 400,200 420,230 440,265 480,290 520,300" stroke="#ADADAD" stroke-width="2" fill="none"/>
+
+  <!-- === CURVE 3: Controlled handoff (gated staircase) === -->
+  <!-- Dominant curve — full saturation -->
+  <polyline points="100,320 170,320 170,254 350,254 350,173 530,173 530,128 600,128" stroke="#2a1a0e" stroke-width="2.5" fill="none"/>
+
+  <!-- Gate tick markers on staircase edges -->
+  <line x1="170" y1="248" x2="170" y2="260" stroke="#787878" stroke-width="2"/>
+  <line x1="165" y1="254" x2="175" y2="254" stroke="#787878" stroke-width="2"/>
+
+  <line x1="350" y1="167" x2="350" y2="179" stroke="#787878" stroke-width="2"/>
+  <line x1="345" y1="173" x2="355" y2="173" stroke="#787878" stroke-width="2"/>
+
+  <line x1="530" y1="122" x2="530" y2="134" stroke="#787878" stroke-width="2"/>
+  <line x1="525" y1="128" x2="535" y2="128" stroke="#787878" stroke-width="2"/>
+
+  <!-- Controlled handoff label -->
+  <text x="608" y="132" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e">handoff</text>
+  <text x="608" y="143" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878">(gated)</text>
+
+  <!-- Legend -->
+  <line x1="90" y1="378" x2="116" y2="378" stroke="#C8102E" stroke-width="2"/>
+  <text x="122" y="382" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454">Bottleneck — authority never transfers</text>
+  <line x1="310" y1="378" x2="336" y2="378" stroke="#ADADAD" stroke-width="2"/>
+  <text x="342" y="382" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454">Cliff — abrupt release, then collapse</text>
+  <line x1="90" y1="396" x2="116" y2="396" stroke="#2a1a0e" stroke-width="2.5"/>
+  <text x="122" y="400" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454">Controlled handoff — benchmark-gated, stops below ceiling</text>
+  <!-- Gate marker legend -->
+  <line x1="355" y1="393" x2="355" y2="401" stroke="#787878" stroke-width="2"/>
+  <line x1="350" y1="397" x2="360" y2="397" stroke="#787878" stroke-width="2"/>
+  <text x="366" y="400" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">= benchmark gate</text>
+</svg>

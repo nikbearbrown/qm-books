@@ -1,0 +1,208 @@
+<!--
+  Title: Successor-Readability: the Same Box, Two Labelings
+  Book: Establishing the Mentorship Compact
+  Chapter: 05-transitioning-to-independence-and-exit
+  Figure: 01
+  Type: comparison diagram
+  Date: 2026-06-06
+  Source: pantry/05-transitioning-to-independence-and-exit-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch05-01">
+  <title id="fig-title-ch05-01">Successor-Readability: the Same Box, Two Labelings</title>
+  <desc>Two side-by-side freezer-box panels showing the same 4x3 grid of sample tubes. Left panel: tubes carry identical shorthand squiggle marks, and a successor token faces the box with a blocked-end connector indicating inaccessibility. Right panel: tubes carry four-field color-banded labels, and the same successor token connects cleanly, assisted by an ELN key glyph.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="05-transitioning-to-independence-and-exit"
+      figure-number="01"
+      figure-title="Successor-Readability: the Same Box, Two Labelings"
+      figure-slug="05-transitioning-to-independence-and-exit-fig-01"
+      figure-type="comparison"
+      priority="CRITICAL"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/05-transitioning-to-independence-and-exit-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch05-01" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+    <marker id="arrow-ch05-01r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">Successor-Readability: the Same Box, Two Labelings</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">The FAIR-at-the-bench test: can a new lab member use this box without asking the intern?</text>
+
+  <!-- Panel divider -->
+  <line x1="350" y1="58" x2="350" y2="360" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- ============ LEFT PANEL: Shorthand (inaccessible) ============ -->
+  <text x="175" y="74" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#C8102E" text-anchor="middle">Author-readable labeling</text>
+
+  <!-- Freezer box schematic (4 cols × 3 rows of circles) -->
+  <rect x="60" y="86" width="168" height="144" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5" rx="0"/>
+
+  <!-- Row 1 -->
+  <circle cx="90"  cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="130" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="170" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="210" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- Row 2 -->
+  <circle cx="90"  cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="130" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="170" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="210" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- Row 3 -->
+  <circle cx="90"  cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="130" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="170" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="210" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+
+  <!-- Shorthand squiggle marks on each tube -->
+  <path d="M 83 110 Q 87 107 91 110 Q 95 113 99 110" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 123 110 Q 127 107 131 110 Q 135 113 139 110" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 163 110 Q 167 107 171 110 Q 175 113 179 110" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 203 110 Q 207 107 211 110 Q 215 113 219 110" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 83 150 Q 87 147 91 150 Q 95 153 99 150" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 123 150 Q 127 147 131 150 Q 135 153 139 150" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 163 150 Q 167 147 171 150 Q 175 153 179 150" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 203 150 Q 207 147 211 150 Q 215 153 219 150" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 83 190 Q 87 187 91 190 Q 95 193 99 190" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 123 190 Q 127 187 131 190 Q 135 193 139 190" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 163 190 Q 167 187 171 190 Q 175 193 179 190" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+  <path d="M 203 190 Q 207 187 211 190 Q 215 193 219 190" stroke="#ADADAD" stroke-width="1.2" fill="none"/>
+
+  <!-- Blocked connector (successor cannot access) -->
+  <line x1="228" y1="158" x2="268" y2="158" stroke="#C8102E" stroke-width="1.5"/>
+  <!-- ⊣ block marker -->
+  <line x1="268" y1="148" x2="268" y2="168" stroke="#C8102E" stroke-width="3"/>
+
+  <!-- Successor token (outline circle) -->
+  <circle cx="298" cy="158" r="22" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="298" y="153" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Successor</text>
+  <text x="298" y="165" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">blocked</text>
+
+  <text x="144" y="254" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#C8102E" text-anchor="middle">Inaccessible to successor</text>
+  <text x="144" y="270" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Shorthand meaningful only to author</text>
+
+  <!-- ============ RIGHT PANEL: Four-field labels (accessible) ============ -->
+  <text x="524" y="74" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#787878" text-anchor="middle">Successor-readable labeling</text>
+
+  <!-- Freezer box schematic (same geometry) -->
+  <rect x="360" y="86" width="168" height="144" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5" rx="0"/>
+
+  <!-- Row 1 -->
+  <circle cx="390" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="430" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="470" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="510" cy="112" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- Row 2 -->
+  <circle cx="390" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="430" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="470" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="510" cy="152" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- Row 3 -->
+  <circle cx="390" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="430" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="470" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <circle cx="510" cy="192" r="16" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+
+  <!-- Four-field micro-bands on each tube (4 colored segment rectangles) -->
+  <!-- Helper function-style: each tube gets 4 tiny colored rectangles arranged in a 2x2 -->
+  <!-- Row 1, tube 1 (390,112) -->
+  <rect x="382" y="105" width="6" height="6" fill="#C8102E"/>
+  <rect x="389" y="105" width="6" height="6" fill="#ADADAD"/>
+  <rect x="382" y="112" width="6" height="6" fill="#545454"/>
+  <rect x="389" y="112" width="6" height="6" fill="#787878"/>
+  <!-- Row 1, tube 2 (430,112) -->
+  <rect x="422" y="105" width="6" height="6" fill="#C8102E"/>
+  <rect x="429" y="105" width="6" height="6" fill="#ADADAD"/>
+  <rect x="422" y="112" width="6" height="6" fill="#545454"/>
+  <rect x="429" y="112" width="6" height="6" fill="#787878"/>
+  <!-- Row 1, tube 3 (470,112) -->
+  <rect x="462" y="105" width="6" height="6" fill="#C8102E"/>
+  <rect x="469" y="105" width="6" height="6" fill="#ADADAD"/>
+  <rect x="462" y="112" width="6" height="6" fill="#545454"/>
+  <rect x="469" y="112" width="6" height="6" fill="#787878"/>
+  <!-- Row 1, tube 4 (510,112) -->
+  <rect x="502" y="105" width="6" height="6" fill="#C8102E"/>
+  <rect x="509" y="105" width="6" height="6" fill="#ADADAD"/>
+  <rect x="502" y="112" width="6" height="6" fill="#545454"/>
+  <rect x="509" y="112" width="6" height="6" fill="#787878"/>
+  <!-- Row 2 -->
+  <rect x="382" y="145" width="6" height="6" fill="#C8102E"/>
+  <rect x="389" y="145" width="6" height="6" fill="#ADADAD"/>
+  <rect x="382" y="152" width="6" height="6" fill="#545454"/>
+  <rect x="389" y="152" width="6" height="6" fill="#787878"/>
+  <rect x="422" y="145" width="6" height="6" fill="#C8102E"/>
+  <rect x="429" y="145" width="6" height="6" fill="#ADADAD"/>
+  <rect x="422" y="152" width="6" height="6" fill="#545454"/>
+  <rect x="429" y="152" width="6" height="6" fill="#787878"/>
+  <rect x="462" y="145" width="6" height="6" fill="#C8102E"/>
+  <rect x="469" y="145" width="6" height="6" fill="#ADADAD"/>
+  <rect x="462" y="152" width="6" height="6" fill="#545454"/>
+  <rect x="469" y="152" width="6" height="6" fill="#787878"/>
+  <rect x="502" y="145" width="6" height="6" fill="#C8102E"/>
+  <rect x="509" y="145" width="6" height="6" fill="#ADADAD"/>
+  <rect x="502" y="152" width="6" height="6" fill="#545454"/>
+  <rect x="509" y="152" width="6" height="6" fill="#787878"/>
+  <!-- Row 3 -->
+  <rect x="382" y="185" width="6" height="6" fill="#C8102E"/>
+  <rect x="389" y="185" width="6" height="6" fill="#ADADAD"/>
+  <rect x="382" y="192" width="6" height="6" fill="#545454"/>
+  <rect x="389" y="192" width="6" height="6" fill="#787878"/>
+  <rect x="422" y="185" width="6" height="6" fill="#C8102E"/>
+  <rect x="429" y="185" width="6" height="6" fill="#ADADAD"/>
+  <rect x="422" y="192" width="6" height="6" fill="#545454"/>
+  <rect x="429" y="192" width="6" height="6" fill="#787878"/>
+  <rect x="462" y="185" width="6" height="6" fill="#C8102E"/>
+  <rect x="469" y="185" width="6" height="6" fill="#ADADAD"/>
+  <rect x="462" y="192" width="6" height="6" fill="#545454"/>
+  <rect x="469" y="192" width="6" height="6" fill="#787878"/>
+  <rect x="502" y="185" width="6" height="6" fill="#C8102E"/>
+  <rect x="509" y="185" width="6" height="6" fill="#ADADAD"/>
+  <rect x="502" y="192" width="6" height="6" fill="#545454"/>
+  <rect x="509" y="192" width="6" height="6" fill="#787878"/>
+
+  <!-- ELN key glyph (box with key-notch) -->
+  <rect x="532" y="130" width="44" height="52" fill="#FFFFFF" stroke="#C8860E" stroke-width="1.5" rx="0"/>
+  <line x1="538" y1="140" x2="570" y2="140" stroke="#ADADAD" stroke-width="1"/>
+  <line x1="538" y1="148" x2="570" y2="148" stroke="#ADADAD" stroke-width="1"/>
+  <!-- Key-notch -->
+  <path d="M 546 160 L 554 160 L 550 168 Z" fill="#C8860E"/>
+  <text x="554" y="177" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#C8860E" text-anchor="middle">ELN</text>
+  <text x="554" y="187" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#C8860E" text-anchor="middle">key</text>
+
+  <!-- Clean access arrow -->
+  <line x1="528" y1="158" x2="582" y2="158" stroke="#787878" stroke-width="1.5" marker-end="url(#arrow-ch05-01)"/>
+
+  <!-- Successor token (accessible) -->
+  <circle cx="614" cy="158" r="22" fill="#F5F5F5" stroke="#787878" stroke-width="1.5"/>
+  <text x="614" y="153" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Successor</text>
+  <text x="614" y="165" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">can access</text>
+
+  <text x="524" y="254" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#787878" text-anchor="middle">Accessible to successor</text>
+  <text x="524" y="270" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Date · initials · project code · condition + ELN key</text>
+
+  <!-- Four-field label key -->
+  <rect x="362" y="296" width="8" height="8" fill="#C8102E"/>
+  <text x="376" y="305" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">date</text>
+  <rect x="406" y="296" width="8" height="8" fill="#ADADAD"/>
+  <text x="420" y="305" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">initials</text>
+  <rect x="456" y="296" width="8" height="8" fill="#545454"/>
+  <text x="470" y="305" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">project</text>
+  <rect x="510" y="296" width="8" height="8" fill="#787878"/>
+  <text x="524" y="305" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">condition</text>
+
+  <!-- Caption -->
+  <text x="350" y="342" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">The FAIR-at-the-bench test: once the intern leaves, can a successor use this without asking her?</text>
+  <text x="350" y="358" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Both boxes are identical; labeling discipline is the only variable.</text>
+  <text x="350" y="395" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Color bands represent the four label fields — date, initials, project code, condition — not actual text.</text>
+</svg>

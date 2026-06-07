@@ -1,0 +1,114 @@
+<!--
+  Title: The Exit Conversation in Three Movements
+  Book: Establishing the Mentorship Compact
+  Chapter: 05-transitioning-to-independence-and-exit
+  Figure: 02
+  Type: process diagram (sequential)
+  Date: 2026-06-06
+  Source: pantry/05-transitioning-to-independence-and-exit-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch05-02">
+  <title id="fig-title-ch05-02">The Exit Conversation in Three Movements</title>
+  <desc>A horizontal three-movement process diagram showing the exit interview sequence: growth review, career discussion, then network conversation — a forward-pointing launch sequence. Above and set apart, a grade-report glyph is blocked with a rejected marker, showing the performance-review frame is explicitly set aside.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="05-transitioning-to-independence-and-exit"
+      figure-number="02"
+      figure-title="The Exit Conversation in Three Movements"
+      figure-slug="05-transitioning-to-independence-and-exit-fig-02"
+      figure-type="process-diagram"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/05-transitioning-to-independence-and-exit-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch05-02" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch05-02r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The Exit Conversation in Three Movements</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">A forward-pointing launch sequence — not a performance review</text>
+
+  <!-- === REJECTED FRAME (above and set apart) === -->
+  <!-- Grade report glyph with block marker -->
+  <rect x="265" y="62" width="88" height="52" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Rule lines suggesting a grade report -->
+  <line x1="273" y1="74" x2="345" y2="74" stroke="#ADADAD" stroke-width="1"/>
+  <line x1="273" y1="82" x2="345" y2="82" stroke="#ADADAD" stroke-width="1"/>
+  <!-- Grade mark -->
+  <text x="300" y="97" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="13" fill="#ADADAD" text-anchor="middle">A/B</text>
+  <!-- Block (⊣) marker -->
+  <line x1="353" y1="88" x2="390" y2="88" stroke="#C8102E" stroke-width="1.5"/>
+  <line x1="390" y1="78" x2="390" y2="98" stroke="#C8102E" stroke-width="3"/>
+  <text x="400" y="92" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E">not this</text>
+  <text x="309" y="125" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E" text-anchor="middle">Performance review — set aside</text>
+
+  <!-- Separator line between rejected frame and main flow -->
+  <line x1="100" y1="140" x2="600" y2="140" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- === THREE MOVEMENTS === -->
+
+  <!-- Movement 1: Growth review -->
+  <rect x="60" y="160" width="162" height="90" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="60" y="160" width="4" height="90" fill="#C8102E"/>
+  <text x="141" y="185" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Movement 1</text>
+  <text x="141" y="201" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Growth review</text>
+  <!-- Rising arc glyph -->
+  <path d="M 108 228 Q 130 210 152 218" stroke="#C8102E" stroke-width="2" fill="none"/>
+  <text x="141" y="240" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">What did she build?</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="222" y1="205" x2="264" y2="205" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch05-02)"/>
+
+  <!-- Movement 2: Career discussion -->
+  <rect x="266" y="160" width="168" height="90" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="266" y="160" width="4" height="90" fill="#787878"/>
+  <text x="350" y="185" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Movement 2</text>
+  <text x="350" y="201" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Career discussion</text>
+  <!-- Forked-path glyph -->
+  <line x1="334" y1="218" x2="350" y2="230" stroke="#787878" stroke-width="1.5"/>
+  <line x1="350" y1="230" x2="338" y2="242" stroke="#787878" stroke-width="1.5"/>
+  <line x1="350" y1="230" x2="362" y2="242" stroke="#787878" stroke-width="1.5"/>
+  <text x="350" y="248" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Where is she going?</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="434" y1="205" x2="476" y2="205" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch05-02)"/>
+
+  <!-- Movement 3: Network conversation -->
+  <rect x="478" y="160" width="162" height="90" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="478" y="160" width="4" height="90" fill="#ADADAD"/>
+  <text x="559" y="185" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Movement 3</text>
+  <text x="559" y="201" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Network conversation</text>
+  <!-- Three-node network glyph -->
+  <circle cx="540" cy="228" r="5" fill="#ADADAD"/>
+  <circle cx="559" cy="220" r="5" fill="#ADADAD"/>
+  <circle cx="578" cy="228" r="5" fill="#ADADAD"/>
+  <line x1="540" y1="228" x2="559" y2="220" stroke="#ADADAD" stroke-width="1"/>
+  <line x1="559" y1="220" x2="578" y2="228" stroke="#ADADAD" stroke-width="1"/>
+  <text x="559" y="248" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Who should she meet?</text>
+
+  <!-- Forward exit arrow (off-panel) -->
+  <line x1="640" y1="205" x2="680" y2="205" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch05-02)"/>
+  <text x="660" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">forward</text>
+
+  <!-- Annotation block -->
+  <rect x="60" y="290" width="580" height="52" fill="#F5F5F5" stroke="#C8860E" stroke-width="1" rx="0"/>
+  <rect x="60" y="290" width="3" height="52" fill="#C8860E"/>
+  <text x="350" y="312" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">The exit interview is oriented forward, not evaluative. It is a launch sequence.</text>
+  <text x="350" y="330" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Each movement builds on the last; the final arrow exits off-panel — there is no end node.</text>
+
+  <!-- Caption -->
+  <text x="350" y="380" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Growth review → career discussion → network conversation.</text>
+  <text x="350" y="396" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">The performance-review frame is explicitly set aside before the conversation begins.</text>
+</svg>

@@ -1,0 +1,135 @@
+<!--
+  Title: Matching the Response to the Exclusion Mechanism
+  Book: Establishing the Mentorship Compact
+  Chapter: 06-establishing-a-practice-of-inclusion
+  Figure: 02
+  Type: decision flowchart
+  Date: 2026-06-06
+  Source: pantry/06-establishing-a-practice-of-inclusion-cajal.md
+-->
+<svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch06-02">
+  <title id="fig-title-ch06-02">Matching the Response to the Exclusion Mechanism</title>
+  <desc>A decision flowchart routing an observed exclusionary moment by mechanism. Active exclusions route to a sub-decision between naming it and redirecting it. Structural or recurring patterns route to an invite-explicitly response chained to a procedure-change follow-through. A dashed default path leads directly to invite-explicitly when the mechanism is uncertain.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="06-establishing-a-practice-of-inclusion"
+      figure-number="02"
+      figure-title="Matching the Response to the Exclusion Mechanism"
+      figure-slug="06-establishing-a-practice-of-inclusion-fig-02"
+      figure-type="decision-flowchart"
+      priority="CRITICAL"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/06-establishing-a-practice-of-inclusion-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch06-02" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch06-02g" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="480" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">Matching the Response to the Exclusion Mechanism</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Mechanism, not magnitude, routes the response. When uncertain: invite explicitly.</text>
+
+  <!-- === Entry node: exclusionary moment observed === -->
+  <rect x="46" y="64" width="145" height="56" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="118" y="86" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Exclusionary</text>
+  <text x="118" y="99" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">moment observed</text>
+  <text x="118" y="113" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(noted by mentor)</text>
+
+  <!-- Arrow to mechanism diamond -->
+  <line x1="191" y1="92" x2="228" y2="92" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch06-02)"/>
+
+  <!-- === Main mechanism diamond === -->
+  <polygon points="295,62 355,92 295,122 235,92" fill="#F5F5F5" stroke="#2a1a0e" stroke-width="1.5"/>
+  <text x="295" y="87" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Identifiable</text>
+  <text x="295" y="100" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">actor &amp; act?</text>
+
+  <!-- === UPPER BRANCH: Active → sub-decision === -->
+  <line x1="295" y1="62" x2="295" y2="32" stroke="#2a1a0e" stroke-width="1.5"/>
+  <line x1="295" y1="32" x2="470" y2="32" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch06-02)"/>
+  <text x="382" y="26" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">yes — active act</text>
+
+  <!-- Active sub-diamond -->
+  <polygon points="530,12 580,32 530,52 480,32" fill="#F5F5F5" stroke="#ADADAD" stroke-width="1"/>
+  <text x="530" y="28" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">Boundary</text>
+  <text x="530" y="40" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">crossed vs</text>
+
+  <!-- Name it response (upper of two) -->
+  <line x1="530" y1="12" x2="530" y2="-8" stroke="#ADADAD" stroke-width="1"/>
+  <!-- Name it box -->
+  <rect x="472" y="62" width="116" height="42" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="472" y="62" width="4" height="42" fill="#C8860E"/>
+  <!-- Name-it glyph: group-facing shape -->
+  <circle cx="496" cy="83" r="8" fill="none" stroke="#C8860E" stroke-width="1.5"/>
+  <line x1="496" y1="83" x2="488" y2="94" stroke="#C8860E" stroke-width="1.5"/>
+  <line x1="496" y1="83" x2="504" y2="94" stroke="#C8860E" stroke-width="1.5"/>
+  <text x="556" y="78" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Name it</text>
+  <text x="556" y="91" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">address in moment</text>
+  <!-- Arrow from sub-diamond down to name-it -->
+  <line x1="530" y1="52" x2="530" y2="62" stroke="#ADADAD" stroke-width="1" marker-end="url(#arrow-ch06-02)"/>
+
+  <!-- Redirect it response (below name-it) -->
+  <rect x="472" y="118" width="116" height="42" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="472" y="118" width="4" height="42" fill="#C8860E"/>
+  <!-- Redirect glyph -->
+  <path d="M 492 132 Q 504 128 516 136 Q 508 136 504 148" stroke="#C8860E" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch06-02)"/>
+  <text x="556" y="134" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Redirect it</text>
+  <text x="556" y="147" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">reframe in moment</text>
+
+  <!-- Sub-diamond to redirect -->
+  <line x1="580" y1="32" x2="610" y2="32" stroke="#ADADAD" stroke-width="1"/>
+  <line x1="610" y1="32" x2="610" y2="139" stroke="#ADADAD" stroke-width="1"/>
+  <line x1="610" y1="139" x2="588" y2="139" stroke="#ADADAD" stroke-width="1" marker-end="url(#arrow-ch06-02)"/>
+
+  <!-- === LOWER BRANCH: Structural / recurring → invite + change === -->
+  <line x1="295" y1="122" x2="295" y2="192" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch06-02)"/>
+  <text x="315" y="162" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">structural /</text>
+  <text x="315" y="175" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">recurring</text>
+
+  <!-- Invite explicitly node -->
+  <rect x="200" y="194" width="190" height="52" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="200" y="194" width="4" height="52" fill="#787878"/>
+  <text x="295" y="217" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Invite explicitly</text>
+  <text x="295" y="232" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">direct, named invitation</text>
+  <text x="295" y="244" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">to specific contribution</text>
+
+  <!-- Arrow invite → change-procedure -->
+  <line x1="390" y1="220" x2="432" y2="220" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch06-02)"/>
+
+  <!-- Change procedure node -->
+  <rect x="434" y="194" width="200" height="52" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="434" y="194" width="4" height="52" fill="#C8102E"/>
+  <!-- Gear-notch glyph -->
+  <circle cx="458" cy="220" r="10" fill="none" stroke="#C8102E" stroke-width="2"/>
+  <circle cx="458" cy="220" r="4" fill="#C8102E"/>
+  <text x="534" y="217" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Change procedure</text>
+  <text x="534" y="231" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">redesign the structure</text>
+  <text x="534" y="243" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">invitation alone is insufficient</text>
+
+  <!-- === DASHED DEFAULT PATH: when uncertain → invite explicitly === -->
+  <path d="M 295 122 Q 200 160 200 194" stroke="#787878" stroke-width="1.5" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow-ch06-02g)"/>
+  <text x="142" y="162" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">when uncertain</text>
+  <text x="142" y="174" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">(default path)</text>
+
+  <!-- Annotation -->
+  <rect x="60" y="285" width="580" height="56" fill="#F5F5F5" stroke="#C8860E" stroke-width="1" rx="0"/>
+  <rect x="60" y="285" width="3" height="56" fill="#C8860E"/>
+  <text x="350" y="306" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">The most common misuse: defaulting to "call it out" when the exclusion is structural.</text>
+  <text x="350" y="322" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Naming a structural pattern at an individual actor is a mismatch the flowchart prevents.</text>
+  <text x="350" y="335" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">The dashed default path exists because uncertainty is common — always safe to invite first.</text>
+
+  <!-- Caption -->
+  <text x="350" y="380" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Active exclusions get named or redirected in the moment. Structural patterns get an invitation</text>
+  <text x="350" y="396" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">plus a procedure change. Mechanism, not magnitude, routes the response.</text>
+  <text x="350" y="455" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">The invite-explicitly + change-procedure pair is chained: the invitation alone does not fix structural exclusion.</text>
+</svg>

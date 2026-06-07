@@ -1,0 +1,110 @@
+<!--
+  Title: The Communication Handshake
+  Book: Establishing the Mentorship Compact
+  Chapter: 02-establishing-the-mentorship-compact
+  Figure: 02
+  Type: process flowchart
+  Date: 2026-06-06
+  Source: pantry/02-establishing-the-mentorship-compact-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch02-02">
+  <title id="fig-title-ch02-02">The Communication Handshake</title>
+  <desc>A left-to-right flowchart showing a question routed through channel selection and a latency window, with a main resolution path and an escalation branch for time-sensitive unreachable cases that routes to a named third person before resolving.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="02-establishing-the-mentorship-compact"
+      figure-number="02"
+      figure-title="The Communication Handshake"
+      figure-slug="02-establishing-the-mentorship-compact-fig-02"
+      figure-type="flowchart"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/02-establishing-the-mentorship-compact-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch02-02" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch02-02r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="28" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The Communication Handshake</text>
+  <text x="350" y="46" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Three-agreement protocol for routing questions, with escalation for time-sensitive gaps</text>
+
+  <!-- === Node 1: Question arises (circle) === -->
+  <circle cx="80" cy="175" r="28" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="80" y="170" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Question</text>
+  <text x="80" y="183" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">arises</text>
+
+  <!-- Arrow to channel diamond -->
+  <line x1="108" y1="175" x2="148" y2="175" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-02)"/>
+
+  <!-- === Node 2: Channel routing diamond === -->
+  <polygon points="195,150 240,175 195,200 150,175" fill="#F5F5F5" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="195" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Channel</text>
+  <text x="195" y="183" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">routing</text>
+
+  <!-- Upper path: quick channel -->
+  <line x1="240" y1="175" x2="276" y2="145" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-02)"/>
+  <!-- Lower path: record channel -->
+  <line x1="240" y1="175" x2="276" y2="205" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-02)"/>
+
+  <!-- === Quick channel node === -->
+  <rect x="278" y="120" width="110" height="42" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="333" y="138" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Quick channel</text>
+  <text x="333" y="152" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(immediate, synchronous)</text>
+
+  <!-- === Record channel node === -->
+  <rect x="278" y="180" width="110" height="42" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="333" y="198" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Record channel</text>
+  <text x="333" y="212" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(written, traceable)</text>
+
+  <!-- Both converge on latency window -->
+  <line x1="388" y1="141" x2="424" y2="162" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-02)"/>
+  <line x1="388" y1="201" x2="424" y2="180" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-02)"/>
+
+  <!-- === Node 5: Latency window === -->
+  <rect x="426" y="150" width="116" height="48" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- clock decoration -->
+  <circle cx="445" cy="174" r="9" fill="none" stroke="#545454" stroke-width="1"/>
+  <line x1="445" cy1="174" x2="445" cy2="167" stroke="#545454" stroke-width="1"/>
+  <line x1="445" y1="165" x2="445" y2="174" stroke="#545454" stroke-width="1"/>
+  <line x1="445" y1="174" x2="450" y2="174" stroke="#545454" stroke-width="1"/>
+  <text x="498" y="170" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Latency</text>
+  <text x="498" y="184" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">window</text>
+
+  <!-- Main arrow: latency → resolved -->
+  <line x1="542" y1="174" x2="582" y2="174" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-02)"/>
+
+  <!-- === Resolved end node === -->
+  <circle cx="620" cy="174" r="26" fill="#F5F5F5" stroke="#2a1a0e" stroke-width="1.5"/>
+  <text x="620" y="170" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Question</text>
+  <text x="620" y="183" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">resolved</text>
+
+  <!-- === Escalation path (downward branch from latency) === -->
+  <line x1="484" y1="198" x2="484" y2="255" stroke="#C8102E" stroke-width="1.5" marker-end="url(#arrow-ch02-02r)"/>
+  <!-- Escalation label -->
+  <text x="510" y="230" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E">time-sensitive</text>
+  <text x="510" y="242" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E">+ unreachable</text>
+
+  <!-- === Escalation node: Named third person === -->
+  <rect x="404" y="257" width="160" height="48" fill="#F5F5F5" stroke="#C8102E" stroke-width="1" rx="0"/>
+  <text x="484" y="277" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Named third person</text>
+  <text x="484" y="291" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(designated backup)</text>
+
+  <!-- Escalation node rejoins resolved -->
+  <path d="M 564 281 Q 620 290 620 200" stroke="#2a1a0e" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch02-02)"/>
+
+  <!-- Caption -->
+  <text x="350" y="370" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Questions are routed by channel agreement, answered within a latency window, and — when</text>
+  <text x="350" y="385" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">the mentor is unreachable and the matter is urgent — escalated to a named third person.</text>
+</svg>

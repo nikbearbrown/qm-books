@@ -1,0 +1,108 @@
+<!--
+  Title: The 2/3/1 Timeline Budget
+  Book: Establishing the Mentorship Compact
+  Chapter: 02-establishing-the-mentorship-compact
+  Figure: 01
+  Type: proportional bar / quantitative
+  Date: 2026-06-06
+  Source: pantry/02-establishing-the-mentorship-compact-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch02-01">
+  <title id="fig-title-ch02-01">The 2/3/1 Timeline Budget</title>
+  <desc>A horizontal stacked proportion bar divided in 2:3:1 ratio showing two months training, three months data generation, and one month synthesis, with pressure markers on the training and synthesis segments indicating where compression most often occurs.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="02-establishing-the-mentorship-compact"
+      figure-number="01"
+      figure-title="The 2/3/1 Timeline Budget"
+      figure-slug="02-establishing-the-mentorship-compact-fig-01"
+      figure-type="proportional-bar"
+      priority="CRITICAL"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/02-establishing-the-mentorship-compact-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch02-01" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="30" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The 2/3/1 Timeline Budget</text>
+  <text x="350" y="50" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Six-month internship default allocation — proportional ink enforced</text>
+
+  <!--
+    Total bar width: 580px (x=60 to x=640)
+    Ratio 2:3:1 → total parts = 6
+    Per part = 580/6 ≈ 96.67px
+    Training (2 parts): 60 to 253.3
+    Data (3 parts): 253.3 to 543.3
+    Synthesis (1 part): 543.3 to 640
+  -->
+
+  <!-- Pressure markers (above bar) -->
+  <!-- Training pressure arrow -->
+  <polygon points="156,88 149,100 163,100" fill="#C8860E"/>
+  <text x="156" y="86" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8860E" text-anchor="middle">often compressed</text>
+
+  <!-- Synthesis pressure arrow -->
+  <polygon points="592,88 585,100 599,100" fill="#C8860E"/>
+  <text x="592" y="86" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8860E" text-anchor="middle">often compressed</text>
+
+  <!-- Proportion bar -->
+  <!-- Training segment: 2 parts = 193.3px wide -->
+  <rect x="60" y="120" width="193" height="72" fill="#C8102E" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="156" y="153" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle">Training</text>
+  <text x="156" y="169" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#FFFFFF" text-anchor="middle">2 months</text>
+
+  <!-- Data generation segment: 3 parts = 290px wide -->
+  <rect x="253" y="120" width="290" height="72" fill="#787878" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="398" y="153" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle">Data Generation</text>
+  <text x="398" y="169" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#FFFFFF" text-anchor="middle">3 months</text>
+
+  <!-- Synthesis segment: 1 part = 97px wide -->
+  <rect x="543" y="120" width="97" height="72" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="591" y="153" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Synthesis</text>
+  <text x="591" y="169" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#2a1a0e" text-anchor="middle">1 month</text>
+
+  <!-- Month axis -->
+  <line x1="60" y1="210" x2="640" y2="210" stroke="#2a1a0e" stroke-width="1.5"/>
+  <!-- Ticks at month boundaries: 0, 1, 2, 3, 4, 5, 6 -->
+  <line x1="60"  y1="206" x2="60"  y2="214" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="157" y1="206" x2="157" y2="214" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="253" y1="206" x2="253" y2="214" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="350" y1="206" x2="350" y2="214" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="447" y1="206" x2="447" y2="214" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="543" y1="206" x2="543" y2="214" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="640" y1="206" x2="640" y2="214" stroke="#2a1a0e" stroke-width="1"/>
+
+  <!-- Month labels -->
+  <text x="60"  y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">0</text>
+  <text x="157" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">1</text>
+  <text x="253" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">2</text>
+  <text x="350" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">3</text>
+  <text x="447" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">4</text>
+  <text x="543" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">5</text>
+  <text x="640" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="11" fill="#545454" text-anchor="middle">6</text>
+  <text x="350" y="244" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">months</text>
+
+  <!-- Ratio annotation -->
+  <text x="350" y="280" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="13" fill="#2a1a0e" text-anchor="middle">2 : 3 : 1</text>
+  <text x="156" y="298" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">training</text>
+  <text x="398" y="298" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">data generation</text>
+  <text x="591" y="298" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">synthesis</text>
+
+  <!-- Divider lines from ratio to segment centers -->
+  <line x1="300" y1="282" x2="253" y2="282" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+  <line x1="400" y1="282" x2="543" y2="282" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- Caption -->
+  <text x="350" y="345" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Default internship budget. Training and synthesis blocks are the ones most often raided.</text>
+  <text x="350" y="362" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Segment areas exactly proportional to duration (2:3:1).</text>
+</svg>

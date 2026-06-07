@@ -1,0 +1,93 @@
+<!--
+  Title: Same Signal, Two Readings
+  Book: Establishing the Mentorship Compact
+  Chapter: 01-introduction
+  Figure: 02
+  Type: comparison / fork diagram
+  Date: 2026-06-06
+  Source: pantry/01-introduction-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-02">
+  <title id="fig-title-02">Same Signal, Two Readings</title>
+  <desc>A fork diagram showing one observed intern behavior splitting into two divergent interpretations: the deficit reading ends inquiry with a blocked terminal, while the design reading loops back to examine supervisory structure.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="01-introduction"
+      figure-number="02"
+      figure-title="Same Signal, Two Readings"
+      figure-slug="01-introduction-fig-02"
+      figure-type="comparison"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/01-introduction-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-02a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-02b" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+    <marker id="arrow-02c" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Figure title -->
+  <text x="350" y="30" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" font-weight="400" fill="#2a1a0e" text-anchor="middle">Same Signal, Two Readings</text>
+  <text x="350" y="50" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">The same observable behavior is ambiguous between a deficit reading and a design reading</text>
+
+  <!-- === TOP: Observed behavior node === -->
+  <rect x="250" y="70" width="200" height="52" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="350" y="91" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Observed intern behavior</text>
+  <text x="350" y="107" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">(repeated protocol failure; silence)</text>
+
+  <!-- Arrow left-down to deficit panel -->
+  <line x1="300" y1="122" x2="190" y2="190" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-02a)"/>
+  <!-- Arrow right-down to design panel -->
+  <line x1="400" y1="122" x2="510" y2="190" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-02a)"/>
+
+  <!-- === LEFT PANEL: Deficit reading === -->
+  <rect x="80" y="190" width="220" height="110" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Red accent left border -->
+  <rect x="80" y="190" width="4" height="110" fill="#C8102E"/>
+  <text x="200" y="213" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#2a1a0e" text-anchor="middle">Deficit reading</text>
+  <text x="200" y="230" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">"The intern is the problem"</text>
+  <text x="200" y="246" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Inquiry ends. No structural</text>
+  <text x="200" y="260" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">question is asked.</text>
+
+  <!-- Blocked terminal below deficit panel -->
+  <line x1="200" y1="300" x2="200" y2="340" stroke="#C8102E" stroke-width="1.5"/>
+  <!-- Block marker (⊣ style) -->
+  <line x1="185" y1="340" x2="215" y2="340" stroke="#C8102E" stroke-width="3"/>
+  <text x="200" y="360" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E" text-anchor="middle">Inquiry blocked</text>
+
+  <!-- === RIGHT PANEL: Design reading === -->
+  <rect x="400" y="190" width="220" height="110" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Ochre accent left border (decorative) -->
+  <rect x="400" y="190" width="4" height="110" fill="#C8860E"/>
+  <text x="510" y="213" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#2a1a0e" text-anchor="middle">Design reading</text>
+  <text x="510" y="230" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">"The structure may be missing"</text>
+  <text x="510" y="246" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Signal redirected toward the</text>
+  <text x="510" y="260" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">supervision structure.</text>
+
+  <!-- Feedback arrow looping back up to structure -->
+  <path d="M 510 300 Q 620 340 640 250 Q 640 170 530 130" stroke="#787878" stroke-width="1.5" fill="none" marker-end="url(#arrow-02c)"/>
+  <!-- Structure target box -->
+  <rect x="430" y="320" width="160" height="40" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Bracket glyph representing structure -->
+  <text x="510" y="332" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Supervision structure</text>
+  <text x="510" y="348" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">examined and redesigned</text>
+  <!-- Structural bracket decoration -->
+  <text x="414" y="345" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="16" fill="#C8860E">[</text>
+  <text x="583" y="345" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="16" fill="#C8860E">]</text>
+
+  <!-- Caption -->
+  <text x="350" y="400" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Two readings of the same behavior dictate opposite responses. The course trains the second.</text>
+</svg>

@@ -1,0 +1,102 @@
+<!--
+  Title: The No-Fault Reporting Loop
+  Book: Establishing the Mentorship Compact
+  Chapter: 04-cultivating-research-identity
+  Figure: 02
+  Type: cycle diagram
+  Date: 2026-06-06
+  Source: pantry/04-cultivating-research-identity-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch04-02">
+  <title id="fig-title-ch04-02">The No-Fault Reporting Loop</title>
+  <desc>A clockwise cycle diagram with four nodes: error event, immediate report, non-punitive response, and cause addressed through training — the cycle returning to safe reporting. A punitive-branch stub breaks away from the response node, terminating in a concealment box that shows what one punitive act produces instead.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="04-cultivating-research-identity"
+      figure-number="02"
+      figure-title="The No-Fault Reporting Loop"
+      figure-slug="04-cultivating-research-identity-fig-02"
+      figure-type="cycle-diagram"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/04-cultivating-research-identity-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch04-02" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch04-02r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The No-Fault Reporting Loop</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">A closed loop that one punitive response converts into a concealment loop</text>
+
+  <!--
+    Four nodes arranged clockwise on a circle of radius ~120, centered at (310, 220):
+    Top (12 o'clock): Error event — (310, 100)
+    Right (3 o'clock): Immediate report — (430, 220)
+    Bottom (6 o'clock): Non-punitive response — (310, 340)
+    Left (9 o'clock): Cause addressed — (190, 220)
+  -->
+
+  <!-- Circle guide (decorative) -->
+  <circle cx="310" cy="220" r="118" fill="none" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- Curved arrows between nodes (clockwise) -->
+  <!-- Error → Report (top → right) -->
+  <path d="M 330 106 Q 410 140 422 204" stroke="#2a1a0e" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch04-02)"/>
+  <!-- Report → Non-punitive (right → bottom) -->
+  <path d="M 422 236 Q 408 306 338 334" stroke="#2a1a0e" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch04-02)"/>
+  <!-- Non-punitive → Cause addressed (bottom → left) -->
+  <path d="M 282 338 Q 208 318 198 252" stroke="#2a1a0e" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch04-02)"/>
+  <!-- Cause addressed → Error (left → top, completing cycle) -->
+  <path d="M 198 208 Q 210 140 294 108" stroke="#2a1a0e" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch04-02)"/>
+
+  <!-- === Node 1: Error event (top) === -->
+  <circle cx="310" cy="95" r="38" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="310" y="89" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Error</text>
+  <text x="310" y="102" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">event</text>
+  <text x="310" y="115" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">(neutral data)</text>
+
+  <!-- === Node 2: Immediate report (right) === -->
+  <circle cx="432" cy="220" r="42" fill="#C8102E" stroke="none"/>
+  <text x="432" y="213" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Immediate</text>
+  <text x="432" y="226" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">report</text>
+  <text x="432" y="239" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">to mentor</text>
+
+  <!-- === Node 3: Non-punitive response (bottom) === -->
+  <circle cx="310" cy="340" r="42" fill="#787878" stroke="none"/>
+  <text x="310" y="333" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">No</text>
+  <text x="310" y="346" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">punishment</text>
+  <text x="310" y="359" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">non-punitive</text>
+
+  <!-- === Node 4: Cause addressed (left) === -->
+  <circle cx="188" cy="220" r="42" fill="#ADADAD" stroke="none"/>
+  <text x="188" y="213" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">Cause</text>
+  <text x="188" y="226" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#2a1a0e" text-anchor="middle">addressed</text>
+  <text x="188" y="239" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">via training</text>
+
+  <!-- === Punitive branch stub (from non-punitive node, going right) === -->
+  <line x1="352" y1="340" x2="500" y2="340" stroke="#C8102E" stroke-width="1.5" marker-end="url(#arrow-ch04-02r)"/>
+  <text x="426" y="330" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E" text-anchor="middle">if punished instead</text>
+
+  <!-- Concealment glyph (closed/shaded box) -->
+  <rect x="502" y="320" width="90" height="40" fill="#2a1a0e" stroke="none" rx="0"/>
+  <text x="547" y="337" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Concealment</text>
+  <text x="547" y="351" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">errors hidden</text>
+
+  <!-- Stub label -->
+  <text x="547" y="376" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E" text-anchor="middle">loop collapses</text>
+
+  <!-- Caption -->
+  <text x="350" y="400" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">The loop is self-sustaining until one punitive response converts it into a concealment loop.</text>
+</svg>

@@ -1,0 +1,140 @@
+<!--
+  Title: Inclusion Is Grantable; Belonging Is Observable
+  Book: Establishing the Mentorship Compact
+  Chapter: 06-establishing-a-practice-of-inclusion
+  Figure: 01
+  Type: two-layer comparison diagram
+  Date: 2026-06-06
+  Source: pantry/06-establishing-a-practice-of-inclusion-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch06-01">
+  <title id="fig-title-ch06-01">Inclusion Is Grantable; Belonging Is Observable</title>
+  <desc>A two-layer diagram. Upper layer: four grantable-access tokens (key, seat, project, channel) connected to two identical intern tokens. Lower layer: intern A shows an expansive participation fan; intern B shows a collapsed fan routing to a single trusted person. Identical access above, divergent participation below — the asymmetry is the figure's claim.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="06-establishing-a-practice-of-inclusion"
+      figure-number="01"
+      figure-title="Inclusion Is Grantable; Belonging Is Observable"
+      figure-slug="06-establishing-a-practice-of-inclusion-fig-01"
+      figure-type="two-layer-comparison"
+      priority="CRITICAL"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/06-establishing-a-practice-of-inclusion-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch06-01" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch06-01g" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+    <marker id="arrow-ch06-01r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">Inclusion Is Grantable; Belonging Is Observable</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Identical access does not produce identical participation</text>
+
+  <!-- Layer separator -->
+  <line x1="60" y1="175" x2="640" y2="175" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- Layer labels -->
+  <text x="350" y="72" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#C8102E" text-anchor="middle">Layer 1 — What the mentor can grant (Inclusion)</text>
+  <text x="350" y="196" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#787878" text-anchor="middle">Layer 2 — What the intern experiences (Belonging) — read from behavior</text>
+
+  <!-- === UPPER LAYER: Four grantable access tokens === -->
+  <!-- Key shape -->
+  <rect x="86" y="86" width="80" height="54" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Key icon: circle + bar -->
+  <circle cx="112" cy="107" r="10" fill="none" stroke="#C8102E" stroke-width="2"/>
+  <rect x="119" y="105" width="28" height="4" fill="#C8102E"/>
+  <rect x="140" y="109" width="4" height="6" fill="#C8102E"/>
+  <rect x="134" y="109" width="4" height="8" fill="#C8102E"/>
+  <text x="126" y="130" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Lab access</text>
+
+  <!-- Chair shape -->
+  <rect x="196" y="86" width="80" height="54" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Chair icon: seat + back -->
+  <rect x="218" y="107" width="36" height="8" fill="#C8102E"/>
+  <rect x="218" y="99" width="6" height="8" fill="#C8102E"/>
+  <rect x="248" y="99" width="6" height="8" fill="#C8102E"/>
+  <rect x="220" y="115" width="4" height="12" fill="#C8102E"/>
+  <rect x="248" y="115" width="4" height="12" fill="#C8102E"/>
+  <text x="236" y="130" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Meeting seat</text>
+
+  <!-- Folder shape -->
+  <rect x="306" y="86" width="88" height="54" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Folder icon -->
+  <rect x="322" y="100" width="58" height="36" fill="none" stroke="#C8102E" stroke-width="2"/>
+  <rect x="322" y="96" width="28" height="8" fill="none" stroke="#C8102E" stroke-width="2"/>
+  <text x="350" y="130" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Project access</text>
+
+  <!-- Channel-wave shape -->
+  <rect x="424" y="86" width="80" height="54" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <!-- Wave icon -->
+  <path d="M 440 108 Q 452 98 464 108 Q 476 118 488 108" stroke="#C8102E" stroke-width="2" fill="none"/>
+  <path d="M 444 118 Q 456 108 468 118 Q 480 128 484 120" stroke="#C8102E" stroke-width="1.5" fill="none"/>
+  <text x="464" y="130" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Communication</text>
+
+  <!-- Bracket spanning all four tokens -->
+  <text x="60" y="115" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="32" fill="#C8860E">{</text>
+  <text x="536" y="115" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="32" fill="#C8860E">}</text>
+  <text x="350" y="158" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8860E" text-anchor="middle">identical access granted to both interns</text>
+
+  <!-- Thin connectors from access tokens to intern tokens (below layer separator) -->
+  <!-- Connector lines to Intern A (at x=210, y=270) -->
+  <line x1="126" y1="175" x2="210" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+  <line x1="236" y1="175" x2="210" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+  <line x1="350" y1="175" x2="210" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+  <line x1="464" y1="175" x2="210" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+
+  <!-- Connector lines to Intern B (at x=490, y=270) -->
+  <line x1="126" y1="175" x2="490" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+  <line x1="236" y1="175" x2="490" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+  <line x1="350" y1="175" x2="490" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+  <line x1="464" y1="175" x2="490" y2="212" stroke="#D4D4D4" stroke-width="0.75"/>
+
+  <!-- === LOWER LAYER: Two intern tokens with divergent participation === -->
+
+  <!-- Intern A token -->
+  <circle cx="210" cy="238" r="22" fill="#787878" stroke="none"/>
+  <text x="210" y="233" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">Intern A</text>
+  <text x="210" y="246" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">belonging</text>
+
+  <!-- Expansive participation fan (three arrows radiating out) -->
+  <line x1="188" y1="260" x2="152" y2="288" stroke="#787878" stroke-width="1.5" marker-end="url(#arrow-ch06-01g)"/>
+  <line x1="210" y1="260" x2="210" y2="300" stroke="#787878" stroke-width="1.5" marker-end="url(#arrow-ch06-01g)"/>
+  <line x1="232" y1="260" x2="268" y2="288" stroke="#787878" stroke-width="1.5" marker-end="url(#arrow-ch06-01g)"/>
+  <text x="210" y="320" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#787878" text-anchor="middle">Expansive participation</text>
+  <text x="210" y="334" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">engages across the lab</text>
+
+  <!-- Intern B token -->
+  <circle cx="490" cy="238" r="22" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="490" y="233" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Intern B</text>
+  <text x="490" y="246" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">withdrawn</text>
+
+  <!-- Collapsed fan (shortened inward arrows + one routing sideways) -->
+  <line x1="476" y1="260" x2="468" y2="275" stroke="#ADADAD" stroke-width="1" marker-end="url(#arrow-ch06-01)"/>
+  <line x1="490" y1="260" x2="490" y2="278" stroke="#ADADAD" stroke-width="1" marker-end="url(#arrow-ch06-01)"/>
+  <!-- One red routing arrow to single trusted person -->
+  <line x1="512" y1="260" x2="568" y2="290" stroke="#C8102E" stroke-width="1.5" marker-end="url(#arrow-ch06-01r)"/>
+  <!-- Single trusted-person node -->
+  <circle cx="584" cy="300" r="16" fill="#F5F5F5" stroke="#C8102E" stroke-width="1"/>
+  <text x="584" y="296" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">one</text>
+  <text x="584" y="308" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">trusted</text>
+
+  <text x="490" y="322" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#ADADAD" text-anchor="middle">Collapsed participation</text>
+  <text x="490" y="336" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">routes to one safe person</text>
+
+  <!-- Caption -->
+  <text x="350" y="374" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Granting access is necessary but not sufficient. Belonging is read from participation behavior,</text>
+  <text x="350" y="390" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">not inferred from permissions. The access layer is identical; the participation layer is the question.</text>
+</svg>

@@ -1,0 +1,103 @@
+<!--
+  Title: The Intervention Threshold
+  Book: Establishing the Mentorship Compact
+  Chapter: 03-scaffolding-technical-competence
+  Figure: 02
+  Type: decision flowchart
+  Date: 2026-06-06
+  Source: pantry/03-scaffolding-technical-competence-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch03-02">
+  <title id="fig-title-ch03-02">The Intervention Threshold</title>
+  <desc>A decision flowchart: when an intern error is imminent, the mentor evaluates cost and reversibility. Irreversible or unsafe errors trigger immediate intervention and stop. Recoverable errors are allowed to complete, then debriefed — because diagnosing the error is the lesson.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="03-scaffolding-technical-competence"
+      figure-number="02"
+      figure-title="The Intervention Threshold"
+      figure-slug="03-scaffolding-technical-competence-fig-02"
+      figure-type="decision-flowchart"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/03-scaffolding-technical-competence-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch03-02" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch03-02r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+    <marker id="arrow-ch03-02g" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="28" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The Intervention Threshold</text>
+  <text x="350" y="46" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Intervene only when the error is irreversible or unsafe — recoverable errors are the lesson</text>
+
+  <!-- === Start node: Error imminent === -->
+  <rect x="46" y="160" width="130" height="56" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="111" y="182" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Error</text>
+  <text x="111" y="197" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">imminent</text>
+  <text x="111" y="212" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">(observed by mentor)</text>
+
+  <!-- Arrow to decision diamond -->
+  <line x1="176" y1="188" x2="216" y2="188" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch03-02)"/>
+
+  <!-- === Decision diamond: cost & reversibility === -->
+  <polygon points="280,155 340,188 280,221 220,188" fill="#F5F5F5" stroke="#2a1a0e" stroke-width="1.5"/>
+  <text x="280" y="183" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">Cost &amp;</text>
+  <text x="280" y="196" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#2a1a0e" text-anchor="middle">reversibility?</text>
+
+  <!-- === Upper branch: Irreversible / unsafe → intervene now === -->
+  <line x1="280" y1="155" x2="280" y2="100" stroke="#C8102E" stroke-width="1.5" marker-end="url(#arrow-ch03-02r)"/>
+  <text x="300" y="132" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E">irreversible</text>
+  <text x="300" y="144" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#C8102E">or unsafe</text>
+
+  <!-- Intervene now node -->
+  <rect x="192" y="60" width="176" height="40" fill="#F5F5F5" stroke="#C8102E" stroke-width="1" rx="0"/>
+  <text x="280" y="78" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#C8102E" text-anchor="middle">Intervene immediately</text>
+  <text x="280" y="93" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">stop the action</text>
+
+  <!-- Blocked terminal -->
+  <line x1="368" y1="80" x2="408" y2="80" stroke="#C8102E" stroke-width="1.5"/>
+  <!-- ⊣ block marker -->
+  <line x1="408" y1="70" x2="408" y2="90" stroke="#C8102E" stroke-width="3"/>
+  <text x="430" y="84" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E">Error stopped</text>
+
+  <!-- === Lower branch: Recoverable → let complete → debrief === -->
+  <line x1="280" y1="221" x2="280" y2="270" stroke="#787878" stroke-width="1.5" marker-end="url(#arrow-ch03-02g)"/>
+  <text x="300" y="250" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878">recoverable</text>
+
+  <!-- Let complete node -->
+  <rect x="192" y="272" width="176" height="40" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="280" y="289" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Let error complete</text>
+  <text x="280" y="304" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">observe the outcome</text>
+
+  <!-- Arrow to debrief -->
+  <line x1="368" y1="292" x2="420" y2="292" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch03-02)"/>
+
+  <!-- Debrief node (two facing brackets) -->
+  <rect x="422" y="270" width="176" height="44" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="406" y="296" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="18" fill="#C8860E">[</text>
+  <text x="510" y="289" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Debrief</text>
+  <text x="510" y="304" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">diagnose the error together</text>
+  <text x="594" y="296" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="18" fill="#C8860E">]</text>
+
+  <!-- Annotation: two paths equal weight note -->
+  <line x1="192" y1="188" x2="160" y2="188" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+  <text x="90" y="135" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Neither path</text>
+  <text x="90" y="148" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">is the default</text>
+
+  <!-- Caption -->
+  <text x="350" y="366" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">The recoverable path is not the failure path — letting it complete and debriefing is the lesson.</text>
+  <text x="350" y="382" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Neither exit from the decision diamond is the default; the error type routes the response.</text>
+</svg>

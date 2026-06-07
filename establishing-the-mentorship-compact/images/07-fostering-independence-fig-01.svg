@@ -1,0 +1,117 @@
+<!--
+  Title: Authority Expands by Decision Class, Gated by Benchmarks
+  Book: Establishing the Mentorship Compact
+  Chapter: 07-fostering-independence
+  Figure: 01
+  Type: staged progression (staircase)
+  Date: 2026-06-06
+  Source: pantry/07-fostering-independence-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch07-01">
+  <title id="fig-title-ch07-01">Authority Expands by Decision Class, Gated by Benchmarks</title>
+  <desc>A rising three-step staircase showing decision authority expanding by category: reagent substitution, then protocol deviation, then experimental-design input. Each step is unlocked by a benchmark gate marked with demonstrated-behavior tallies. Above the staircase, a supervision line descends from dense pre-approval at left to sparse checkpoint dots at right.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="07-fostering-independence"
+      figure-number="01"
+      figure-title="Authority Expands by Decision Class, Gated by Benchmarks"
+      figure-slug="07-fostering-independence-fig-01"
+      figure-type="staged-progression"
+      priority="CRITICAL"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/07-fostering-independence-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch07-01" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">Authority Expands by Decision Class, Gated by Benchmarks</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Trust is extended per decision class on demonstrated behavior — not granted wholesale on a feeling</text>
+
+  <!-- === SUPERVISION LINE (above staircase, descending) === -->
+  <!-- Pre-approval band (thick, left) -->
+  <rect x="60" y="68" width="160" height="18" fill="#2a1a0e" stroke="none" rx="0"/>
+  <text x="140" y="80" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">pre-approval required</text>
+
+  <!-- Transition: medium band -->
+  <rect x="260" y="68" width="140" height="14" fill="#ADADAD" stroke="none" rx="0"/>
+  <text x="330" y="79" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">check-ins</text>
+
+  <!-- Sparse checkpoint dots (right) -->
+  <circle cx="440" cy="75" r="5" fill="#D4D4D4"/>
+  <circle cx="470" cy="75" r="5" fill="#D4D4D4"/>
+  <circle cx="500" cy="75" r="5" fill="#D4D4D4"/>
+  <circle cx="560" cy="75" r="5" fill="#D4D4D4"/>
+  <circle cx="620" cy="75" r="5" fill="#D4D4D4"/>
+  <text x="530" y="92" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#545454" text-anchor="middle">scheduled checkpoints</text>
+
+  <!-- Supervision label -->
+  <text x="30" y="79" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="end">Supervision</text>
+  <text x="30" y="91" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="end">intensity</text>
+
+  <!-- Descending dashed line connecting supervision bands -->
+  <path d="M 220 77 Q 240 77 260 75" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3" fill="none"/>
+  <path d="M 400 75 Q 420 75 440 75" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3" fill="none"/>
+
+  <!-- === STAIRCASE === -->
+  <!-- Step 1: Reagent substitution (lowest, leftmost) -->
+  <rect x="60" y="240" width="175" height="90" fill="#787878" stroke="none" rx="0"/>
+  <text x="147" y="280" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#FFFFFF" text-anchor="middle">Reagent</text>
+  <text x="147" y="295" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#FFFFFF" text-anchor="middle">substitution</text>
+  <text x="147" y="315" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">Step 1 authority</text>
+
+  <!-- Step 2: Protocol deviation (middle) -->
+  <rect x="235" y="190" width="175" height="140" fill="#C8102E" stroke="none" rx="0"/>
+  <text x="322" y="254" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#FFFFFF" text-anchor="middle">Protocol</text>
+  <text x="322" y="269" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#FFFFFF" text-anchor="middle">deviation</text>
+  <text x="322" y="289" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">Step 2 authority</text>
+
+  <!-- Step 3: Experimental-design input (highest, rightmost) -->
+  <rect x="410" y="140" width="210" height="190" fill="#ADADAD" stroke="none" rx="0"/>
+  <text x="515" y="218" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Experimental</text>
+  <text x="515" y="233" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">design input</text>
+  <text x="515" y="253" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Step 3 authority</text>
+
+  <!-- === BENCHMARK GATES at risers === -->
+
+  <!-- Gate 1 (between step 1 and step 2 — riser at x=235) -->
+  <rect x="228" y="220" width="14" height="50" fill="#FFFFFF" stroke="#787878" stroke-width="1.5" rx="0"/>
+  <!-- Keyhole notch -->
+  <circle cx="235" cy="240" r="5" fill="none" stroke="#787878" stroke-width="1.5"/>
+  <rect x="233" y="245" width="4" height="8" fill="#787878"/>
+  <!-- Tally marks (demonstrated behavior) -->
+  <text x="235" y="278" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="8" fill="#545454" text-anchor="middle">|||</text>
+  <text x="235" y="289" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="7" fill="#545454" text-anchor="middle">shown</text>
+
+  <!-- Gate 2 (between step 2 and step 3 — riser at x=410) -->
+  <rect x="403" y="170" width="14" height="50" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.5" rx="0"/>
+  <circle cx="410" cy="190" r="5" fill="none" stroke="#C8102E" stroke-width="1.5"/>
+  <rect x="408" y="195" width="4" height="8" fill="#C8102E"/>
+  <text x="410" y="228" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="8" fill="#545454" text-anchor="middle">|||</text>
+  <text x="410" y="239" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="7" fill="#545454" text-anchor="middle">shown</text>
+
+  <!-- Time arrow (forward timeline) -->
+  <line x1="60" y1="345" x2="640" y2="345" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch07-01)"/>
+  <text x="350" y="362" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="10" fill="#545454" text-anchor="middle">internship timeline →</text>
+
+  <!-- y-axis label -->
+  <text x="34" y="260" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle" transform="rotate(-90, 34, 260)">Decision authority</text>
+
+  <!-- Gate legend -->
+  <rect x="508" y="365" width="10" height="22" fill="#FFFFFF" stroke="#787878" stroke-width="1" rx="0"/>
+  <circle cx="513" cy="372" r="3" fill="none" stroke="#787878" stroke-width="1"/>
+  <rect x="512" y="375" width="2" height="5" fill="#787878"/>
+  <text x="524" y="381" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454">Benchmark gate — demonstrated behavior unlocks next step</text>
+
+  <!-- Caption -->
+  <text x="350" y="404" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Three decision classes; each unlocked by a demonstrated benchmark, not a calendar date.</text>
+</svg>

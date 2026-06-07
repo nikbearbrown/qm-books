@@ -1,0 +1,139 @@
+<!--
+  Title: Two Data-Review Habits, Two Trajectories
+  Book: Establishing the Mentorship Compact
+  Chapter: 04-cultivating-research-identity
+  Figure: 03
+  Type: comparison with downstream trajectories
+  Date: 2026-06-06
+  Source: pantry/04-cultivating-research-identity-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch04-03">
+  <title id="fig-title-ch04-03">Two Data-Review Habits, Two Trajectories</title>
+  <desc>Two side-by-side panels sharing a time axis. Left panel: mentor answers first, routing directly to an answer, producing a flat dependent trajectory. Right panel: mentor asks the intern for her interpretation first, producing a rising independent trajectory. Same outlier stimulus, opposite long-term outcomes.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="04-cultivating-research-identity"
+      figure-number="03"
+      figure-title="Two Data-Review Habits, Two Trajectories"
+      figure-slug="04-cultivating-research-identity-fig-03"
+      figure-type="comparison-trajectory"
+      priority="IMPORTANT"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/04-cultivating-research-identity-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch04-03" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+    <marker id="arrow-ch04-03r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#C8102E"/>
+    </marker>
+    <marker id="arrow-ch04-03g" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#787878"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="26" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">Two Data-Review Habits, Two Trajectories</text>
+  <text x="350" y="44" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Same review moment — opposite internship outcomes three months later</text>
+
+  <!-- Panel divider -->
+  <line x1="350" y1="58" x2="350" y2="345" stroke="#D4D4D4" stroke-width="0.75" stroke-dasharray="4 3"/>
+
+  <!-- ============ LEFT PANEL: Mentor answers first ============ -->
+  <!-- Panel label -->
+  <text x="196" y="74" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#C8102E" text-anchor="middle">Version A: Mentor answers first</text>
+
+  <!-- Outlier stimulus (scatter + ringed outlier) -->
+  <!-- Scatter dots -->
+  <circle cx="90" cy="115" r="3" fill="#2a1a0e"/>
+  <circle cx="102" cy="108" r="3" fill="#2a1a0e"/>
+  <circle cx="115" cy="120" r="3" fill="#2a1a0e"/>
+  <circle cx="96" cy="125" r="3" fill="#2a1a0e"/>
+  <circle cx="108" cy="112" r="3" fill="#2a1a0e"/>
+  <!-- Outlier dot (displaced) -->
+  <circle cx="148" cy="94" r="3" fill="#2a1a0e"/>
+  <!-- Outlier ring -->
+  <circle cx="148" cy="94" r="9" fill="none" stroke="#2a1a0e" stroke-width="1.5"/>
+  <text x="120" y="145" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">outlier detected</text>
+
+  <!-- Mentor → answer (red path, bypassing intern) -->
+  <circle cx="115" cy="175" r="14" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="115" y="179" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">Mentor</text>
+
+  <!-- Arrow from mentor directly to answer -->
+  <line x1="130" y1="175" x2="178" y2="175" stroke="#C8102E" stroke-width="1.5" marker-end="url(#arrow-ch04-03r)"/>
+
+  <!-- Answer glyph -->
+  <rect x="180" y="162" width="70" height="26" fill="#F5F5F5" stroke="#C8102E" stroke-width="1" rx="0"/>
+  <text x="215" y="179" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E" text-anchor="middle">Explains it</text>
+
+  <!-- Intern token below -->
+  <circle cx="115" cy="215" r="14" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="115" y="219" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">Intern</text>
+
+  <!-- Flat trajectory: dependent intern -->
+  <text x="196" y="268" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Month 5: still waiting</text>
+  <!-- Trajectory: flat line -->
+  <rect x="50" y="280" width="265" height="32" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="0.75" rx="0"/>
+  <line x1="66" y1="296" x2="299" y2="296" stroke="#C8102E" stroke-width="2"/>
+  <!-- Waiting posture token at end -->
+  <circle cx="308" cy="296" r="10" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="308" y="300" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="7" fill="#2a1a0e" text-anchor="middle">→?</text>
+  <text x="196" y="325" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E" text-anchor="middle">Dependent intern</text>
+
+  <!-- ============ RIGHT PANEL: Mentor asks first ============ -->
+  <text x="524" y="74" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="12" fill="#787878" text-anchor="middle">Version B: Mentor asks first</text>
+
+  <!-- Identical outlier stimulus (right panel) -->
+  <circle cx="380" cy="115" r="3" fill="#2a1a0e"/>
+  <circle cx="392" cy="108" r="3" fill="#2a1a0e"/>
+  <circle cx="405" cy="120" r="3" fill="#2a1a0e"/>
+  <circle cx="386" cy="125" r="3" fill="#2a1a0e"/>
+  <circle cx="398" cy="112" r="3" fill="#2a1a0e"/>
+  <!-- Outlier -->
+  <circle cx="438" cy="94" r="3" fill="#2a1a0e"/>
+  <circle cx="438" cy="94" r="9" fill="none" stroke="#2a1a0e" stroke-width="1.5"/>
+  <text x="410" y="145" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">outlier detected</text>
+
+  <!-- Mentor token -->
+  <circle cx="405" cy="175" r="14" fill="#ADADAD" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="405" y="179" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#2a1a0e" text-anchor="middle">Mentor</text>
+
+  <!-- Intern token -->
+  <circle cx="460" cy="175" r="14" fill="#545454" stroke="none"/>
+  <text x="460" y="179" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="8" fill="#FFFFFF" text-anchor="middle">Intern</text>
+
+  <!-- Arrow: mentor → intern (invitation loop) -->
+  <path d="M 418 168 Q 440 155 447 162" stroke="#787878" stroke-width="1.5" fill="none" marker-end="url(#arrow-ch04-03g)"/>
+  <text x="436" y="150" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#787878" text-anchor="middle">asks first</text>
+
+  <!-- Intern interprets glyph -->
+  <rect x="480" y="162" width="80" height="26" fill="#F5F5F5" stroke="#787878" stroke-width="1" rx="0"/>
+  <text x="520" y="179" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#787878" text-anchor="middle">Intern interprets</text>
+
+  <!-- Rising trajectory -->
+  <text x="524" y="268" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#545454" text-anchor="middle">Month 5: interprets unprompted</text>
+  <!-- Trajectory: rising line in chart area -->
+  <rect x="360" y="280" width="280" height="32" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="0.75" rx="0"/>
+  <!-- Rising line -->
+  <line x1="376" y1="306" x2="624" y2="284" stroke="#C8102E" stroke-width="2.5"/>
+  <!-- Independent intern token at end -->
+  <circle cx="630" cy="282" r="10" fill="#C8102E" stroke="none"/>
+  <!-- Interpretation glyph on token -->
+  <text x="630" y="286" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="7" fill="#FFFFFF" text-anchor="middle">→!</text>
+  <text x="524" y="325" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#C8102E" text-anchor="middle">Independent intern</text>
+
+  <!-- Shared time axis label -->
+  <line x1="50" y1="345" x2="650" y2="345" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow-ch04-03)"/>
+  <text x="350" y="360" font-family="'JetBrains Mono', 'Fira Code', 'Courier New', monospace" font-size="10" fill="#545454" text-anchor="middle">months →</text>
+
+  <!-- Caption -->
+  <text x="350" y="390" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">A five-second habit difference at the review moment compounds into opposite interns at month five.</text>
+</svg>

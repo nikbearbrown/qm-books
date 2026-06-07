@@ -1,0 +1,103 @@
+<!--
+  Title: The Three-Move Scope-Check
+  Book: Establishing the Mentorship Compact
+  Chapter: 02-establishing-the-mentorship-compact
+  Figure: 03
+  Type: process diagram (sequential steps)
+  Date: 2026-06-06
+  Source: pantry/02-establishing-the-mentorship-compact-cajal.md
+-->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-title-ch02-03">
+  <title id="fig-title-ch02-03">The Three-Move Scope-Check</title>
+  <desc>A three-step horizontal process diagram showing how a mentor handles an over-ambitious proposal: acknowledge the ambition, surface the concrete risk, then redirect to one bounded goal — raising the standard rather than lowering it.</desc>
+  <metadata>
+    <cajal:figure xmlns:cajal="https://bearbrown.ai/cajal/1.0"
+      book="Establishing the Mentorship Compact"
+      book-slug="establishing-the-mentorship-compact"
+      chapter="02-establishing-the-mentorship-compact"
+      figure-number="03"
+      figure-title="The Three-Move Scope-Check"
+      figure-slug="02-establishing-the-mentorship-compact-fig-03"
+      figure-type="process-diagram"
+      priority="SUPPLEMENTARY"
+      author="Srinivas Sridhar"
+      date-generated="2026-06-06"
+      source-file="pantry/02-establishing-the-mentorship-compact-cajal.md"/>
+  </metadata>
+
+  <defs>
+    <marker id="arrow-ch02-03" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="350" y="28" font-family="'EB Garamond', 'Garamond', Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">The Three-Move Scope-Check</text>
+  <text x="350" y="46" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Acknowledge → Surface risk → Redirect to one bounded goal</text>
+
+  <!-- === INPUT: Over-scoped proposal cluster === -->
+  <!-- Four overlapping outline squares representing an over-ambitious proposal -->
+  <rect x="36" y="145" width="40" height="40" fill="#FFFFFF" stroke="#ADADAD" stroke-width="1" rx="0"/>
+  <rect x="50" y="155" width="40" height="40" fill="#FFFFFF" stroke="#ADADAD" stroke-width="1" rx="0"/>
+  <rect x="44" y="140" width="40" height="40" fill="#FFFFFF" stroke="#ADADAD" stroke-width="1" rx="0"/>
+  <rect x="58" y="150" width="40" height="40" fill="#FFFFFF" stroke="#ADADAD" stroke-width="1" rx="0"/>
+  <!-- Label below cluster -->
+  <text x="78" y="207" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Over-scoped</text>
+  <text x="78" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">proposal</text>
+
+  <!-- Arrow from cluster to step 1 -->
+  <line x1="118" y1="175" x2="156" y2="175" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-03)"/>
+
+  <!-- === Step 1: Acknowledge === -->
+  <rect x="158" y="148" width="120" height="54" fill="#F5F5F5" stroke="#787878" stroke-width="1" rx="0"/>
+  <!-- Green accent left border -->
+  <rect x="158" y="148" width="4" height="54" fill="#787878"/>
+  <text x="218" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Step 1</text>
+  <text x="218" y="186" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#2a1a0e" text-anchor="middle">Acknowledge</text>
+  <text x="218" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Name the ambition</text>
+
+  <!-- Arrow step 1 → 2 -->
+  <line x1="278" y1="175" x2="316" y2="175" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-03)"/>
+
+  <!-- === Step 2: Surface risk === -->
+  <rect x="318" y="148" width="120" height="54" fill="#F5F5F5" stroke="#ADADAD" stroke-width="1" rx="0"/>
+  <rect x="318" y="148" width="4" height="54" fill="#C8860E"/>
+  <!-- Warning wedge glyph -->
+  <polygon points="404,156 418,156 411,148" fill="#C8860E"/>
+  <text x="378" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Step 2</text>
+  <text x="378" y="186" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Surface risk</text>
+  <text x="378" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Name the concrete cost</text>
+
+  <!-- Arrow step 2 → 3 -->
+  <line x1="438" y1="175" x2="476" y2="175" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-03)"/>
+
+  <!-- === Step 3: Redirect === -->
+  <rect x="478" y="148" width="120" height="54" fill="#F5F5F5" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <rect x="478" y="148" width="4" height="54" fill="#C8102E"/>
+  <text x="538" y="171" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Step 3</text>
+  <text x="538" y="186" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">Redirect</text>
+  <text x="538" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">One bounded goal</text>
+
+  <!-- Arrow from step 3 to output -->
+  <line x1="598" y1="175" x2="630" y2="175" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow-ch02-03)"/>
+
+  <!-- === OUTPUT: Single bounded goal (larger than any input square) === -->
+  <rect x="633" y="152" width="48" height="48" fill="#C8102E" stroke="#D4D4D4" stroke-width="1" rx="0"/>
+  <text x="657" y="178" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">One</text>
+  <text x="657" y="191" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="9" fill="#FFFFFF" text-anchor="middle">goal</text>
+  <text x="657" y="220" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">Raised</text>
+  <text x="657" y="233" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="10" fill="#545454" text-anchor="middle">standard</text>
+
+  <!-- Annotation box below -->
+  <rect x="60" y="268" width="580" height="64" fill="#F5F5F5" stroke="#C8860E" stroke-width="1" rx="0"/>
+  <!-- Ochre left border accent -->
+  <rect x="60" y="268" width="3" height="64" fill="#C8860E"/>
+  <text x="350" y="289" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">The redirect raises the standard rather than lowering it — one goal done with mastery</text>
+  <text x="350" y="305" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">is more valuable than four techniques done inadequately. The bounded goal output</text>
+  <text x="350" y="321" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#2a1a0e" text-anchor="middle">is drawn larger than any single input square to mark this.</text>
+
+  <!-- Caption -->
+  <text x="350" y="370" font-family="'Inter', -apple-system, 'Helvetica Neue', sans-serif" font-size="11" fill="#545454" text-anchor="middle">Acknowledge ambition → surface concrete risk → redirect to one bounded, mastery-level goal.</text>
+</svg>
